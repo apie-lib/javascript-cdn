@@ -1,0 +1,1 @@
+import{A as o,d as s}from"./p-DOIATF4-.js";const p=o,r=s;export{p as ApieSingleInput,r as defineCustomElement}
